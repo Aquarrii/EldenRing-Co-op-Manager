@@ -1,0 +1,1 @@
+# EldenRing Co-op Manager
